@@ -1,1 +1,1 @@
-# Study
+For Study Wiki
